@@ -11,11 +11,13 @@ ssh <username>@tusker.unl.edu
 * uploading from local to remote
 ```shell
 scp -r ./<folder_name> <username>@tusker.unl.edu:/work/<group_name>/<username>
-# it transfers a folder from the current directory (./) to the $WORK directory of the HCC supercomputer, Tusker.
+# it transfers from the current directory (./) to the $WORK directory of supercomputer.
 ``` 
 * downloading from remote to local
+```shell
 $ scp -r <username>@tusker.unl.edu:/work/<group_name>/<username>/<folder_name> ./
-# it transfers a folder from the $WORK directory of the HCC supercomputer, Tusker, to the current directory (./).
+# it transfers from the $WORK directory of the supercomputer, to the current directory (./).
+```
 #### Use Cyberduck
 ## Setup - windows
 * create an account on HCC
