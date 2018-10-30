@@ -35,3 +35,7 @@ $ scp -r <username>@tusker.unl.edu:/work/<group_name>/<username>/<folder_name> .
 ```shell
 dos2unix <filename>
 ```
+* show the sizes of the files and totals in the current directory
+```shell
+du
+```
