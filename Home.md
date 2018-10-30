@@ -19,6 +19,7 @@ $ scp -r <username>@tusker.unl.edu:/work/<group_name>/<username>/<folder_name> .
 # it transfers from the $WORK directory of the supercomputer, to the current directory (./).
 ```
 #### Use Cyberduck
+* follow [this link](https://hcc-docs.unl.edu/pages/viewpage.action?pageId=2851290).
 ## Setup - windows
 * create an account on HCC
     * requires setting up Duo on your phone
